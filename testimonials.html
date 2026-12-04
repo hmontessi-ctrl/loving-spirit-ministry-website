@@ -15,6 +15,16 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles-2043.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BRGH0C8LR1"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-BRGH0C8LR1');
+document.addEventListener('click', function(e){ var a = e.target.closest('a'); if(!a) return; var h = a.getAttribute('href') || ''; var t = h.indexOf('tel:') === 0 ? 'call_click' : h.indexOf('sms:') === 0 ? 'text_click' : h.indexOf('mailto:') === 0 ? 'email_click' : null; if(t) gtag('event', t, {link_href: h}); });
+document.addEventListener('submit', function(){ gtag('event', 'form_submit', {}); });
+</script>
 </head>
 <body>
 
